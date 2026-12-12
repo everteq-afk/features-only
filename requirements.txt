@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+# Tested with Python 3.12 and 3.13.
+numpy==2.5.3
+pillow==13.0.0

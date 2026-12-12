@@ -1,0 +1,78 @@
+{
+ "settings": {
+  "people": 200,
+  "sessions": 2,
+  "seed": 0
+ },
+ "extraction": {
+  "raw_recordings": 1200,
+  "raw_left_after_extraction": 0
+ },
+ "colour_card_error": {
+  "before": 5.84,
+  "after": 0.12
+ },
+ "linkage": {
+  "people": 200,
+  "chance": 0.005,
+  "numeric": {
+   "tongue": 0.94,
+   "face": 0.32,
+   "pulse": 0.7,
+   "all": 0.98,
+   "colour_only": 0.855
+  },
+  "categories": {
+   "accuracy": 0.1334,
+   "distinct_combinations": 51,
+   "entropy_bits": 4.8457,
+   "max_bits": 7.6439
+  }
+ },
+ "linkage_colour_only_uncorrected": 0.145,
+ "retention": {
+  "passed": true,
+  "clean": {
+   "findings": [],
+   "files_scanned": 3
+  },
+  "faulty": {
+   "faulty pipeline: copy": {
+    "caught": true,
+    "findings": [
+     "cache\\canary_s0_face.png: contains bytes of canary_s0_face.png",
+     "cache\\canary_s0_face.png: unexpected file outside the feature records",
+     "cache\\canary_s0_face.png: decodes as an image",
+     "cache\\canary_s0_face.png: decoded pixels contain the marker of canary_s0_face.png",
+     "cache\\canary_s0_pulse.npy: contains bytes of canary_s0_pulse.npy",
+     "cache\\canary_s0_pulse.npy: unexpected file outside the feature records",
+     "cache\\canary_s0_pulse.npy: decodes as a numeric array",
+     "cache\\canary_s0_tongue.png: contains bytes of canary_s0_tongue.png",
+     "cache\\canary_s0_tongue.png: unexpected file outside the feature records",
+     "cache\\canary_s0_tongue.png: decodes as an image",
+     "cache\\canary_s0_tongue.png: decoded pixels contain the marker of canary_s0_tongue.png"
+    ]
+   },
+   "faulty pipeline: thumbnail": {
+    "caught": true,
+    "findings": [
+     "cache\\canary_s0_face_preview.jpg: unexpected file outside the feature records",
+     "cache\\canary_s0_face_preview.jpg: decodes as an image",
+     "cache\\canary_s0_tongue_preview.jpg: unexpected file outside the feature records",
+     "cache\\canary_s0_tongue_preview.jpg: decodes as an image"
+    ]
+   },
+   "faulty pipeline: embed": {
+    "caught": true,
+    "findings": [
+     "canary_s0_face.json: feature record is 128601 bytes, limit 2048",
+     "canary_s0_face.json: unexpected fields ['debug']",
+     "canary_s0_pulse.json: feature record is 41422 bytes, limit 2048",
+     "canary_s0_pulse.json: unexpected fields ['debug']",
+     "canary_s0_tongue.json: feature record is 120908 bytes, limit 2048",
+     "canary_s0_tongue.json: unexpected fields ['debug']"
+    ]
+   }
+  }
+ }
+}

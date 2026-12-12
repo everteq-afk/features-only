@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+version = 1
+
+[[annotations]]
+path = "results/results.json"
+SPDX-FileCopyrightText = "2026 Everett X. Wang and contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
